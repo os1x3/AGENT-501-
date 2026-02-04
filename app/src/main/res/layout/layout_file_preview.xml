@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvPreviewTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="File Preview"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/foreground"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="32dp"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cardPreview"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:background="@drawable/bg_card_rounded"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/tvPreviewTitle">
+
+        <ImageView
+            android:id="@+id/imgPreview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_gallery"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <TextView
+            android:id="@+id/tvAiConfidence"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AI Safe Check: 92%"
+            android:background="@drawable/bg_card_rounded"
+            android:padding="8dp"
+            android:textSize="12sp"
+            android:textColor="@color/success"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_margin="16dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <Button
+        android:id="@+id/btnStartUpload"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start Upload"
+        android:background="@drawable/bg_button_primary"
+        android:textColor="@color/primary_foreground"
+        android:layout_marginTop="32dp"
+        app:layout_constraintTop_toBottomOf="@id/cardPreview" />
+
+    <Button
+        android:id="@+id/btnBackFromPreview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        style="?android:attr/borderlessButtonStyle"
+        android:textColor="@color/muted_foreground"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/btnStartUpload" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

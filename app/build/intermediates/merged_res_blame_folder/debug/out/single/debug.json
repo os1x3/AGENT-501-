@@ -1,0 +1,102 @@
+[
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_gradient_primary_secondary.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_gradient_primary_secondary.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\layout_layout_retry_recovery.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\layout\\layout_retry_recovery.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_button_gradient.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_button_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_circle_accent.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_circle_accent.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_circle_gradient.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_circle_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_icon_gradient_rounded.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_icon_gradient_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_button_secondary.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_button_secondary.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_button_outline.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_button_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\layout_layout_file_preview.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\layout\\layout_file_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\layout_layout_file_picker.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\layout\\layout_file_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_custom_progress.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\custom_progress.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_hero_blur.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_hero_blur.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_hero_gradient_rounded.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_hero_gradient_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\layout_layout_upload_progress.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\layout\\layout_upload_progress.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\layout_layout_home.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\layout\\layout_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\layout_layout_result.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\layout\\layout_result.xml"
+    },
+    {
+        "merged": "com.antigravity.agenticupload.app-merged_res-45:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.antigravity.agenticupload.app-main-47:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_card_rounded.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_card_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-merged_res-45:\\drawable_bg_icon_muted.xml.flat",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\drawable\\bg_icon_muted.xml"
+    }
+]

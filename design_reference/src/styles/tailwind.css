@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, #3949ab 0%, #5c6bc0 100%);
+  }
+  
+  .gradient-secondary {
+    background: linear-gradient(135deg, #00bfa5 0%, #1de9b6 100%);
+  }
+  
+  .gradient-accent {
+    background: linear-gradient(135deg, #66bb6a 0%, #81c784 100%);
+  }
+  
+  .gradient-ai {
+    background: linear-gradient(135deg, #3949ab 0%, #00bfa5 50%, #66bb6a 100%);
+  }
+  
+  .animate-gradient {
+    background-size: 200% 200%;
+    animation: gradientShift 3s ease infinite;
+  }
+  
+  @keyframes gradientShift {
+    0%, 100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+}

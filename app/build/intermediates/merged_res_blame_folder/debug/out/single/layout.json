@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-mergeDebugResources-44:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\osvin\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.agenticupload.app-main-47:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.antigravity.agenticupload.app-mergeDebugResources-44:/layout/layout_upload_progress.xml",
+        "source": "com.antigravity.agenticupload.app-main-47:/layout/layout_upload_progress.xml"
+    },
+    {
+        "merged": "com.antigravity.agenticupload.app-mergeDebugResources-44:/layout/layout_file_preview.xml",
+        "source": "com.antigravity.agenticupload.app-main-47:/layout/layout_file_preview.xml"
+    },
+    {
+        "merged": "com.antigravity.agenticupload.app-mergeDebugResources-44:/layout/layout_result.xml",
+        "source": "com.antigravity.agenticupload.app-main-47:/layout/layout_result.xml"
+    },
+    {
+        "merged": "com.antigravity.agenticupload.app-mergeDebugResources-44:/layout/activity_main.xml",
+        "source": "com.antigravity.agenticupload.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.antigravity.agenticupload.app-mergeDebugResources-44:/layout/layout_retry_recovery.xml",
+        "source": "com.antigravity.agenticupload.app-main-47:/layout/layout_retry_recovery.xml"
+    },
+    {
+        "merged": "com.antigravity.agenticupload.app-mergeDebugResources-44:/layout/layout_file_picker.xml",
+        "source": "com.antigravity.agenticupload.app-main-47:/layout/layout_file_picker.xml"
+    },
+    {
+        "merged": "com.antigravity.agenticupload.app-mergeDebugResources-44:/layout/layout_home.xml",
+        "source": "com.antigravity.agenticupload.app-main-47:/layout/layout_home.xml"
+    }
+]
